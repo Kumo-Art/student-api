@@ -22,7 +22,7 @@ builder.Services.AddCors(options =>
 {
     options.AddPolicy("Frontend", policy =>
     {
-        policy.WithOrigins("http://localhost:3000")
+        policy.WithOrigins("http://localhost:3000", "https://get-and-post-seven.vercel.app")
         //this allows our content-type
         .AllowAnyHeader()
         //this allows our GET, POST, PUT etc.
